@@ -87,15 +87,30 @@ export default function Hero() {
 
                 {/* Subheadline & CTA */}
                 <div className="w-full flex flex-col items-center gap-10 pt-12 mt-4 hero-fade">
+                    <p className="font-mono text-xs md:text-sm uppercase tracking-[0.25em] text-accent text-center">
+                        Roberto Chamorro · AI Automation Engineer
+                    </p>
                     <p className="text-xl md:text-2xl font-sans text-foreground max-w-2xl font-normal leading-relaxed text-center">
-                        Implemento arquitecturas RAG y agentes autónomos con el respaldo de 10 años gestionando infraestructura técnica crítica.
+                        Automatización con n8n, Make y Power Automate, agentes LLM y arquitecturas RAG, con más de 10 años en infraestructura y soporte IT corporativo.
+                    </p>
+                    <p className="text-base md:text-lg font-sans text-foreground/70 max-w-2xl text-center -mt-4">
+                        Abierto a oportunidades y proyectos de automatización e IA · España (CET) · Inglés C1
                     </p>
 
-                    <div className="flex justify-center">
-                        <MagneticButton href="/Roberto_Chamorro_AI_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
+                    <div className="flex flex-wrap justify-center gap-4">
+                        <MagneticButton href="#proyectos" className="bg-foreground text-background border border-foreground rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
+                            Ver proyectos
+                        </MagneticButton>
+                        <MagneticButton href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
                             Descargar CV
                         </MagneticButton>
+                        <MagneticButton href="https://github.com/RenixGARM" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
+                            GitHub
+                        </MagneticButton>
                     </div>
+                    <a href="mailto:r.carlos.chamorro.iglesias@gmail.com" className="font-mono text-sm text-foreground/70 hover:text-accent transition-colors -mt-2">
+                        r.carlos.chamorro.iglesias@gmail.com
+                    </a>
                 </div>
             </div>
         </section>

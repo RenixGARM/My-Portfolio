@@ -25,20 +25,20 @@ export default function AvisoLegal() {
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">1. Identidad del Titular de la Web</h2>
                         <p>En cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa a los usuarios que el titular de este sitio web es:</p>
                         <ul className="list-disc pl-5 mt-4 space-y-2">
-                            <li><strong>Nombre:</strong> Roberto Chamorro</li>
-                            <li><strong>Correo Electrónico:</strong> Synaplynx@gmail.com</li>
-                            <li><strong>Ubicación:</strong> Madrid, España</li>
+                            <li><strong>Nombre:</strong> Roberto Carlos Chamorro Iglesias</li>
+                            <li><strong>Correo Electrónico:</strong> r.carlos.chamorro.iglesias@gmail.com</li>
+                            <li><strong>Ubicación:</strong> Valdemoro, Madrid, España</li>
                         </ul>
                     </section>
 
                     <section>
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">2. Objeto del Sitio Web</h2>
-                        <p>Este sitio web funciona como un portfolio profesional digital destinado a mostrar la trayectoria laboral, habilidades, proyectos y servicios técnicos que ofrezco como profesional independiente o experto técnico. El acceso a este sitio implica la aceptación de las presentes condiciones.</p>
+                        <p>Este sitio web funciona como un portfolio profesional digital destinado a mostrar mi trayectoria laboral, habilidades y proyectos como profesional de automatización e inteligencia artificial. El acceso a este sitio implica la aceptación de las presentes condiciones.</p>
                     </section>
 
                     <section>
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">3. Propiedad Intelectual e Industrial</h2>
-                        <p>Todos los textos, diseños, animaciones, código, interfaz y resto de elementos visuales (excluyendo logotipos de terceros o marcas mencionadas a título informativo) son propiedad de Roberto Chamorro. Queda prohibida la reproducción, distribución o modificación sin autorización previa, a excepción de código o recursos librerados explícitamente bajo licencias Open Source en los repositorios enlazados.</p>
+                        <p>Todos los textos, diseños, animaciones, código, interfaz y resto de elementos visuales (excluyendo logotipos de terceros o marcas mencionadas a título informativo) son propiedad de Roberto Carlos Chamorro Iglesias. Queda prohibida la reproducción, distribución o modificación sin autorización previa, a excepción de código o recursos librerados explícitamente bajo licencias Open Source en los repositorios enlazados.</p>
                     </section>
 
                     <section>

@@ -24,18 +24,18 @@ export default function PoliticaPrivacidad() {
                     <section>
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">1. Tratamiento de los Datos Personales</h2>
                         <p>En el marco del cumplimiento del Reglamento General de Protección de Datos (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD), le informo de que al utilizar el formulario de contacto de este sitio, sus datos personales serán procesados de forma confidencial.</p>
-                        <p className="mt-4"><strong>Responsable del Tratamiento:</strong> Roberto Chamorro (Synaplynx@gmail.com).</p>
+                        <p className="mt-4"><strong>Responsable del Tratamiento:</strong> Roberto Carlos Chamorro Iglesias, Valdemoro (Madrid), r.carlos.chamorro.iglesias@gmail.com.</p>
                     </section>
 
                     <section>
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">2. Finalidad y Legitimación</h2>
-                        <p><strong>Finalidad:</strong> Los datos proporcionados a través del formulario (Nombre, Email, Teléfono, Mensaje) se recaban única y exclusivamente con la finalidad de gestionar la consulta técnica, contacto profesional o propuestas de colaboración generadas por el propio usuario.</p>
+                        <p><strong>Finalidad:</strong> Los datos proporcionados a través del formulario (Nombre, Email, Teléfono, Mensaje) se recaban única y exclusivamente con la finalidad de gestionar tu consulta, contacto profesional, oportunidad laboral o propuesta de proyecto.</p>
                         <p className="mt-4"><strong>Legitimación:</strong> La base legal es el consentimiento explícito brindado al enviar el formulario (Art. 6.1.a RGPD).</p>
                     </section>
 
                     <section>
                         <h2 className="text-2xl font-display font-light text-foreground mb-4">3. Conservación y Destinatarios</h2>
-                        <p>Los datos se conservarán durante el tiempo estrictamente necesario para cumplir con la finalidad para la que fueron recabados. No se cederán a terceros, salvo obligación legal. Los envíos se gestionan mediante el proveedor de enrutamiento de correos electrónicos FormSubmit, cuyos servidores de tránsito actúan únicamente como vía de transmisión hacia mi bandeja de entrada.</p>
+                        <p>Los datos se conservarán durante el tiempo estrictamente necesario para cumplir con la finalidad para la que fueron recabados. No se cederán a terceros, salvo obligación legal. Los envíos se gestionan mediante Web3Forms, que actúa como encargado de tratamiento solo para transmitir el mensaje a mi bandeja de entrada.</p>
                     </section>
 
                     <section>
@@ -46,7 +46,7 @@ export default function PoliticaPrivacidad() {
                             <li><strong>Rectificación</strong> o <strong>Supresión</strong> (Derecho al olvido).</li>
                             <li><strong>Limitación</strong> del tratamiento o <strong>Oposición</strong> al mismo.</li>
                         </ul>
-                        <p className="mt-4">Para ejercer sus derechos, póngase en contacto a través de Synaplynx@gmail.com aportando identificación adecuada.</p>
+                        <p className="mt-4">Para ejercer sus derechos, escríbeme a r.carlos.chamorro.iglesias@gmail.com aportando identificación adecuada.</p>
                     </section>
                 </div>
             </div>

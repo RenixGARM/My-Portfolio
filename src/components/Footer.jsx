@@ -23,9 +23,9 @@ export default function Footer() {
                 <div ref={marqueeRef} className="flex whitespace-nowrap text-sm md:text-base font-sans font-bold tracking-widest text-marquee-text uppercase">
                     {[...Array(6)].map((_, i) => (
                         <span key={i} className="flex items-center">
-                            <span className="px-8">CONSTRUYAMOS EL FUTURO</span>
+                            <span className="px-8">AI AUTOMATION ENGINEER</span>
                             <span className="px-8 text-marquee-text/50">+++</span>
-                            <span className="px-8">DISPONIBLE PARA PROYECTOS</span>
+                            <span className="px-8">OPORTUNIDADES Y PROYECTOS</span>
                             <span className="px-8 text-marquee-text/50">+++</span>
                             <span className="px-8">HABLEMOS</span>
                             <span className="px-8 text-marquee-text/50">+++</span>
@@ -55,6 +55,12 @@ export default function Footer() {
                             >
                                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                             </svg>
+                        </a>
+                        <a href="https://github.com/RenixGARM" target="_blank" rel="noreferrer" className="group flex items-center gap-2 px-5 py-2.5 rounded-full border border-foreground/20 bg-foreground/5 hover:bg-[#CB4E3D] hover:border-[#CB4E3D] transition-all duration-300 cursor-expand">
+                            <span className="font-mono text-sm text-foreground uppercase tracking-widest">GitHub</span>
+                        </a>
+                        <a href="mailto:r.carlos.chamorro.iglesias@gmail.com" className="group flex items-center gap-2 px-5 py-2.5 rounded-full border border-foreground/20 bg-foreground/5 hover:bg-[#CB4E3D] hover:border-[#CB4E3D] transition-all duration-300 cursor-expand">
+                            <span className="font-mono text-sm text-foreground">r.carlos.chamorro.iglesias@gmail.com</span>
                         </a>
                     </div>
                 </div>
