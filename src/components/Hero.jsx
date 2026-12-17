@@ -94,7 +94,7 @@ export default function Hero() {
                         Automatización con n8n, Make y Power Automate, agentes LLM y arquitecturas RAG, con más de 10 años en infraestructura y soporte IT corporativo.
                     </p>
                     <p className="text-base md:text-lg font-sans text-foreground/70 max-w-2xl text-center -mt-4">
-                        Abierto a oportunidades y proyectos de automatización e IA · España (CET) · Inglés C1
+                        Abierto a oportunidades y proyectos de automatización e IA · España (CET)
                     </p>
 
                     <div className="flex flex-wrap justify-center gap-4">
@@ -108,7 +108,7 @@ export default function Hero() {
                             GitHub
                         </MagneticButton>
                     </div>
-                    <a href="mailto:r.carlos.chamorro.iglesias@gmail.com" className="font-mono text-sm text-foreground/70 hover:text-accent transition-colors -mt-2">
+                    <a href="mailto:r.carlos.chamorro.iglesias@gmail.com" className="font-sans text-base text-foreground/70 hover:text-accent transition-colors -mt-2">
                         r.carlos.chamorro.iglesias@gmail.com
                     </a>
                 </div>
