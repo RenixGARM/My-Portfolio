@@ -34,7 +34,7 @@ export default function Navbar() {
                     <MagneticButton href="#contact" className="px-4 py-2 sm:px-6 text-[10px] sm:text-xs uppercase tracking-wider bg-foreground text-background rounded-full transition-colors cursor-pointer btn-fill-hover shrink-0 hidden sm:inline-flex">
                         <span>Hablemos</span>
                     </MagneticButton>
-                    <MagneticButton href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="px-4 py-2 sm:px-6 text-[10px] sm:text-xs uppercase tracking-wider bg-foreground text-background rounded-full transition-colors cursor-pointer btn-fill-hover shrink-0 inline-flex sm:hidden">
+                    <MagneticButton href="/Roberto_Chamorro_AI_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="px-4 py-2 sm:px-6 text-[10px] sm:text-xs uppercase tracking-wider bg-foreground text-background rounded-full transition-colors cursor-pointer btn-fill-hover shrink-0 inline-flex sm:hidden">
                         <span>CV</span>
                     </MagneticButton>
                     <button

@@ -101,7 +101,7 @@ export default function Hero() {
                         <MagneticButton href="#proyectos" className="bg-foreground text-background border border-foreground rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
                             Ver proyectos
                         </MagneticButton>
-                        <MagneticButton href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
+                        <MagneticButton href="/Roberto_Chamorro_AI_Engineer.pdf" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
                             Descargar CV
                         </MagneticButton>
                         <MagneticButton href="https://github.com/RenixGARM" target="_blank" rel="noopener noreferrer" className="bg-transparent text-foreground border border-secondary rounded-none uppercase tracking-widest text-sm px-8 py-4 transition-colors cursor-expand btn-fill-hover">
