@@ -6,17 +6,17 @@ const services = [
     {
         id: "01",
         title: "IA generativa",
-        description: "Arquitecturas RAG, agentes autónomos y LLMs integrados en flujos empresariales."
+        description: "Agentes LLM y arquitecturas RAG con LangChain, CrewAI y Flowise, integrados vía API."
     },
     {
         id: "02",
         title: "Infraestructura",
-        description: "Gestión de sistemas críticos, cloud (Azure, AWS) y networking seguro."
+        description: "Microsoft 365 e Intune (MD-102), ServiceNow, Windows, Azure y AWS. Más de 10 años en soporte corporativo."
     },
     {
         id: "03",
         title: "Automatización",
-        description: "Orquestación con n8n, scripts de Python y eliminación de deuda técnica manual."
+        description: "n8n self-hosted, Make y Power Automate para quitar trabajo manual repetitivo entre herramientas."
     }
 ];
 

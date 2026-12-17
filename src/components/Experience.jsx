@@ -25,6 +25,24 @@ const experiences = [
             "Ejecución de tareas 'Hands and feet' en colaboración con equipos internacionales de ingeniería."
         ],
         tags: ["ITIL", "BMC Remedy", "Windows Sysadmin", "Videoconferencia"]
+    },
+    {
+        company: "CISET",
+        period: "2016 - 2017",
+        role: "Técnico de soporte CAU",
+        description: [
+            "Centro de atención a usuarios: resolución y escalado de incidencias de puesto de trabajo, cuentas y aplicaciones corporativas."
+        ],
+        tags: ["Soporte CAU", "Windows", "Atención a usuarios"]
+    },
+    {
+        company: "BINCORE",
+        period: "2014",
+        role: "Técnico de soporte IT",
+        description: [
+            "Inicio de mi trayectoria en soporte técnico e infraestructura, base de más de 10 años en entornos IT corporativos."
+        ],
+        tags: ["Soporte IT", "Infraestructura"]
     }
 ];
 

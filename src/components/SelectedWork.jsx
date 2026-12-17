@@ -7,75 +7,64 @@ const works = [
     {
         id: 1,
         title: "FinFlow MVP",
-        description: "Motor Financiero NLP via Google AI Studio",
+        description: "Problema: registrar gastos a mano. Rol: diseño y desarrollo del MVP. Stack: React, Gemini, Firebase y Google Sheets.",
         gradient: "from-blue-900/20 to-black",
         device: "mobile",
         images: ["/finflow/1.jpg", "/finflow/2.jpg", "/finflow/3.jpg", "/finflow/4.jpg", "/finflow/5.jpg", "/finflow/6.jpg", "/finflow/7.jpg", "/finflow/8.jpg"],
         modalContent: (
-            <div className="flex flex-col gap-6 font-sans font-normal text-foreground text-justify">
-                <p>
-                    <strong>FinFlow</strong> no es solo un gestor de finanzas; es un experimento exitoso en la nueva frontera del desarrollo de software. Esta aplicación nace para resolver la fricción sistemática del registro manual de gastos, transformando una tarea tediosa en un flujo automatizado, inteligente y multiplataforma.
-                </p>
+            <div className="flex flex-col gap-6 font-sans font-normal text-foreground">
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">El problema: la brecha de datos financieros</h4>
-                    <p>La mayoría de los usuarios abandonan el seguimiento de sus finanzas debido a la complejidad de categorizar gastos y la falta de integración entre sus herramientas de uso diario. FinFlow elimina esta barrera mediante una interfaz minimalista y un motor de procesamiento cognitivo que entiende el contexto de cada transacción.</p>
+                    <h4 className="text-xl font-display font-light text-accent">Problema</h4>
+                    <p>Registrar y categorizar gastos a mano es tedioso y se abandona. FinFlow es un MVP personal para convertir ese registro en un flujo rápido desde el móvil.</p>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Stack tecnológico de vanguardia</h4>
+                    <h4 className="text-xl font-display font-light text-accent">Mi rol</h4>
+                    <p>Diseño del producto, arquitectura y desarrollo del MVP, con apoyo de herramientas de IA para generar y revisar código. Yo defino requisitos, reviso el resultado, depuro errores y decido qué entra y qué no.</p>
+                </div>
+                <div className="flex flex-col gap-2">
+                    <h4 className="text-xl font-display font-light text-accent">Stack</h4>
                     <ul className="list-disc pl-5 space-y-2">
-                        <li><strong>Frontend & PWA:</strong> Construida con React 19 y Tailwind CSS, la aplicación ofrece una experiencia nativa en cualquier dispositivo (iOS, Android, Desktop) gracias a su arquitectura de Progressive Web App, garantizando fluidez y acceso offline.</li>
-                        <li><strong>Cerebro de IA (Gemini Flash):</strong> Integración directa con el modelo Gemini 2.5 Flash para la categorización inteligente de transacciones y procesamiento de tickets vía OCR. La IA no solo etiqueta, sino que extrae insights accionables de los hábitos de consumo.</li>
-                        <li><strong>Ecosistema de datos (Google Sheets API):</strong> A diferencia de las bases de datos cerradas, FinFlow utiliza Google Sheets como backend opcional. Esto otorga al usuario la soberanía total sobre sus datos, permitiendo auditorías externas y visualizaciones personalizadas en una herramienta que ya conocen y dominan.</li>
+                        <li><strong>Frontend PWA:</strong> React y Tailwind CSS, usable en móvil y escritorio.</li>
+                        <li><strong>IA:</strong> categorización de transacciones en lenguaje natural y lectura de tickets con modelos Gemini vía Google AI Studio.</li>
+                        <li><strong>Datos:</strong> Firebase y Google Sheets como backend opcional, para que el usuario conserve el control de sus datos.</li>
                     </ul>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Innovación en el proceso: Vibe Coding</h4>
-                    <p>Lo que hace a FinFlow verdaderamente disruptiva es su origen: ha sido desarrollada íntegramente mediante lenguaje natural (Vibe Coding).</p>
-                    <p>Este proyecto demuestra que la barrera entre la idea y la ejecución se ha disuelto. Mediante una colaboración simbiótica entre el ingeniero y modelos de lenguaje avanzados, se ha logrado un ciclo de iteración ultrarrápido, donde la arquitectura, la lógica de negocio y el diseño UI/UX fueron esculpidos a través de diálogos técnicos de alto nivel, priorizando la intención y el flujo sobre la sintaxis tradicional.</p>
+                    <h4 className="text-xl font-display font-light text-accent">Resultado</h4>
+                    <p>MVP funcional con captura de gastos, categorización automática y dashboard de flujo de caja. Es un proyecto personal en evolución; no presento métricas de usuarios ni de ahorro porque no las he medido en producción.</p>
                 </div>
-                <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Características clave:</h4>
-                    <ul className="list-disc pl-5 space-y-2">
-                        <li><strong>OCR inteligente:</strong> Captura de gastos mediante cámara con extracción automática de datos.</li>
-                        <li><strong>Dashboard analítico:</strong> Visualización dinámica de flujos de caja mediante Recharts.</li>
-                        <li><strong>Sincronización en tiempo real:</strong> Persistencia híbrida entre almacenamiento local y la nube de Google.</li>
-                        <li><strong>Privacidad por diseño:</strong> Control total del usuario sobre sus credenciales y almacenamiento.</li>
-                    </ul>
-                </div>
-                <p className="mt-4 text-accent italic font-serif">
-                    FinFlow es el testimonio de cómo la Inteligencia Artificial está redefiniendo no solo qué construimos, sino cómo lo construimos.
-                </p>
             </div>
         )
     },
     {
         id: 2,
         title: "Automatización y agentes",
-        description: "Orquestación n8n y enjambres de agentes autónomos",
+        description: "Problema: tareas repetitivas entre herramientas. Rol: diseño y operación de flujos. Stack: n8n self-hosted en VPS, Make, Power Automate y APIs LLM.",
         gradient: "from-zinc-800/20 to-black",
         device: "laptop",
         images: ["/vps/1.png", "/vps/2.png", "/vps/3.png"],
         modalContent: (
-            <div className="flex flex-col gap-6 font-sans font-normal text-foreground text-justify">
-                <p>
-                    <strong>Automatización y agentes</strong> es la piedra angular de mis soluciones de productividad empresarial. A través de la orquestación avanzada de agentes y flujos de trabajo, transformo operaciones manuales en sistemas autónomos de alta eficiencia.
-                </p>
+            <div className="flex flex-col gap-6 font-sans font-normal text-foreground">
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Automatización con n8n y agentes</h4>
-                    <p>Diseño y construyo complejas canalizaciones de datos utilizando <strong>n8n</strong>. Estos flujos integran sistemas desconectados (CRMs, bases de datos, APIs de terceros, IA) para automatizar tareas repetitivas. Además, implemento enjambres de Inteligencia Artificial capaces de tomar decisiones, procesar lenguaje natural y ejecutar acciones contextualmente, multiplicando las capacidades de cualquier equipo humano.</p>
+                    <h4 className="text-xl font-display font-light text-accent">Problema</h4>
+                    <p>En soporte y operaciones se pierde mucho tiempo moviendo datos entre herramientas, respondiendo lo mismo y haciendo reportes a mano.</p>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Impacto en el negocio</h4>
+                    <h4 className="text-xl font-display font-light text-accent">Mi rol</h4>
+                    <p>Diseño, construyo y opero mis propios flujos de automatización y agentes. En mi empleo actual uso Power Automate y consultas de lectura a Microsoft Graph API con mis permisos de Intune Administrator para sacar reportes que alimentan automatizaciones.</p>
+                </div>
+                <div className="flex flex-col gap-2">
+                    <h4 className="text-xl font-display font-light text-accent">Stack</h4>
                     <ul className="list-disc pl-5 space-y-2">
-                        <li><strong>Optimización de procesos:</strong> Eliminación de cuellos de botella y reducción drástica de errores humanos en la operativa diaria.</li>
-                        <li><strong>Recuperación de tiempo:</strong> Devolución de miles de horas al equipo para que puedan concentrarse en trabajo creativo, estratégico y de alto valor.</li>
-                        <li><strong>Aumento de beneficios:</strong> Al minimizar los costes operativos y acelerar la entrega de valor, las automatizaciones impactan directa y positivamente en el ROI del cliente.</li>
+                        <li><strong>n8n self-hosted</strong> en mi propio VPS, administrado con Easypanel y contenedores Docker.</li>
+                        <li><strong>Make y Power Automate</strong> para integraciones rápidas y flujos en Microsoft 365.</li>
+                        <li><strong>Agentes LLM</strong> con LangChain, CrewAI, AutoGen y Flowise, arquitecturas RAG y APIs de OpenAI y Claude.</li>
+                        <li><strong>Bots de Telegram</strong> conectados a la API de OpenAI como interfaz de uso diario.</li>
                     </ul>
                 </div>
                 <div className="flex flex-col gap-2">
-                    <h4 className="text-xl font-display font-light text-accent">Infraestructura propia y gestionada</h4>
-                    <p>La independencia tecnológica es clave. He desplegado mi propia instancia de n8n dentro de un <strong>Servidor Virtual Privado (VPS)</strong> dedicado.</p>
-                    <p>Para la orquestación y despliegue rápido, administro toda la infraestructura a través de <strong>Easypanel</strong>. Esta capa de abstracción simplifica enormemente el mantenimiento de contenedores Docker y la gestión de redes, permitiéndome enfocar el 100% de mi energía y atención donde realmente importa: el diseño, funcionamiento y escalabilidad de los flujos de trabajo de mis clientes.</p>
+                    <h4 className="text-xl font-display font-light text-accent">Resultado</h4>
+                    <p>Un ecosistema propio funcionando en mi VPS que uso para automatizar tareas reales y prototipar agentes antes de proponerlos en entornos corporativos. Sin métricas inventadas: cuando un flujo entra en un equipo, lo que importa es medir horas, errores y adopción, y eso se define caso a caso.</p>
                 </div>
             </div>
         )
@@ -339,8 +328,7 @@ export default function SelectedWork() {
                 <div className="mt-20 border-t border-foreground/5 pt-12 flex flex-col items-center justify-center text-center ai-footer-card">
                     <p className="text-foreground/70 font-sans text-sm md:text-base max-w-2xl leading-relaxed">
                         <span className="block mb-2 font-mono uppercase tracking-widest text-accent text-xs">P.D. (Y por si te lo preguntabas...)</span>
-                        Este portfolio ha sido programado desde cero <strong>sin escribir ni una sola línea de código a mano</strong>. Sin embargo, toda la arquitectura web, la lógica de animación, la paleta de colores y el diseño UX/UI han sido dirigidos y conceptualizados aportando mi expertise técnico y creatividad. Todo el código fue generado conversando "mano a algoritmo" a través de <span className="text-foreground font-medium">Antigravity</span>, el asistente Coder impulsado por IA. <span className="block mt-2 font-display italic text-lg text-foreground">Welcome to the future. 🚀</span>
-                    </p>
+Este portfolio lo he construido dirigiendo herramientas de IA: defino la arquitectura, el diseño y la lógica, y reviso, depuro y ajusto el código generado hasta que funciona como quiero. Es la misma forma de trabajar que aplico a la automatización: criterio técnico primero, herramienta después.</p>
                 </div>
             </div>
 

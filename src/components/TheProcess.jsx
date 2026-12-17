@@ -3,9 +3,9 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 
 const steps = [
-    { num: "01", title: "Auditoría", text: "Evaluación de deuda técnica, cuellos de botella operativos y detección de oportunidades para mayor impacto de IA." },
-    { num: "02", title: "Arquitectura", text: "Generación del plano base para infraestructura fundacional sólida combinada con capacidades de flujos agénticos." },
-    { num: "03", title: "Despliegue", text: "Paso a producción. Implementación de pipelines CI/CD, hosting securizado y configuración de dashboards de telemetría." }
+    { num: "01", title: "Problema", text: "Entender el proceso real: qué se hace a mano, dónde se pierde tiempo y qué se puede medir." },
+    { num: "02", title: "Prototipo", text: "Flujo o agente mínimo funcionando con datos reales, revisado y depurado antes de escalar." },
+    { num: "03", title: "Puesta en marcha", text: "Despliegue con control de errores, permisos mínimos y seguimiento de uso para decidir si aporta." }
 ];
 
 export default function TheProcess() {
